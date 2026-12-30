@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 85e9a60066df14f45b562b2bc70156cc, type: 3}
+  m_Name: Red Fish
+  m_EditorClassIdentifier: Assembly-CSharp::Fish
+  fishName: Red
+  fishSprite: {fileID: 1722037426169773196, guid: b9b2004e0b81a64119b633291718cf3b, type: 3}
+  description: Striking red color you can spot from a distance. Bold fish that doesn't
+    back down from anything
+  rarity: 2
+  baseValue: 50
+  catchWeight: 0.05

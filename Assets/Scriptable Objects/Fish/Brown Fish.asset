@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 85e9a60066df14f45b562b2bc70156cc, type: 3}
+  m_Name: Brown Fish
+  m_EditorClassIdentifier: Assembly-CSharp::Fish
+  fishName: Brown
+  fishSprite: {fileID: 872370917949656475, guid: 668354656850ea211af8ccb10227c6c4, type: 3}
+  description: Not much to look at, but they're everywhere in muddy water. Solid,
+    dependable fish.
+  rarity: 0
+  baseValue: 15
+  catchWeight: 0.35

@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 85e9a60066df14f45b562b2bc70156cc, type: 3}
+  m_Name: Golden Fish
+  m_EditorClassIdentifier: Assembly-CSharp::Fish
+  fishName: Gold
+  fishSprite: {fileID: -6962373728337940789, guid: 61fc8288f35f62a6d9f38d87691fef1f, type: 3}
+  description: Hardly ever see these. When you do, those gold scales are unmistakable.
+    Everyone wants one.
+  rarity: 3
+  baseValue: 100
+  catchWeight: 0.01
